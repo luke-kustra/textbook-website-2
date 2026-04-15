@@ -6,7 +6,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default function handler(req, res) {
   try {
-    const filePath = join(__dirname, 'textbooks.json');
+    const filePath = join(__dirname, '..', 'data', 'textbooks.json');
     const textbooks = JSON.parse(readFileSync(filePath, 'utf8'));
     const { subject } = req.query;
     if (subject) {
