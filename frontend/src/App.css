@@ -472,3 +472,67 @@ header h1 {
   color: var(--text-muted, #888);
   font-weight: 500;
 }
+
+/* Fallback links (no PDF available) */
+.fallback-section {
+  margin: 16px 0;
+}
+
+.fallback-heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text, #555);
+  margin: 0 0 10px;
+}
+
+.fallback-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.fallback-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid var(--border, #ccc);
+  border-radius: 6px;
+  color: var(--text-h, #222);
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.fallback-btn:hover {
+  background: var(--accent-bg, #f0f0f0);
+  border-color: var(--accent, #555);
+}
+
+.last-resort {
+  font-size: 13px;
+  color: var(--text, #666);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.last-resort a {
+  color: var(--accent, #0066cc);
+  text-decoration: underline;
+}
+
+.download-btn {
+  display: inline-block;
+  margin: 16px 0;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.download-btn:hover {
+  opacity: 0.9;
+}
